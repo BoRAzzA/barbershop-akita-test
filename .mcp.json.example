@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "kaiten": {
+      "command": "npx",
+      "args": ["-y", "@theyahia/kaiten-mcp"],
+      "env": {
+        "KAITEN_DOMAIN": "your-domain",
+        "KAITEN_TOKEN": "your-kaiten-api-token"
+      }
+    },
+    "github": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-github"],
+      "env": {
+        "GITHUB_TOKEN": "your-github-token"
+      }
+    }
+  }
+}

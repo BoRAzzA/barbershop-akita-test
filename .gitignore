@@ -1,0 +1,58 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Java
+*.class
+*.jar
+*.war
+*.nar
+
+# IntelliJ IDEA
+.idea/
+!.idea/.gitignore
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Allure
+allure-results/
+allure-report/
+
+# Test reports
+test-results/
+reports/
+
+# Logs
+*.log
+logs/
+
+# Temp
+tmp/
+temp/
+*.tmp
+
+# Environment
+.env
+.env.local
+
+# Veai
+.veai/memory/
+.veai/temp/
+.veai/analysis_runs/
+.veai/exact-search/
+.veai/similar-search/
+.veai/onboarding_progress.json
+
+# MCP configuration (contains secrets/tokens)
+.mcp.json
